@@ -89,7 +89,7 @@ function CampaignView({
     <div className="mx-auto w-full max-w-4xl px-4 py-8">
       <Link
         href="/creator/discover"
-        className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline underline-offset-4 mb-6"
+        className="inline-flex min-h-6 items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline underline-offset-4 mb-6"
       >
         <ChevronRightIcon className="size-4 rotate-180" /> Back to browse
       </Link>

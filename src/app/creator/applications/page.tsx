@@ -122,7 +122,7 @@ function ApplicationCard({
                     ? creatorCampaignPath(app.campaign)
                     : `/creator/campaigns/${app.campaign_id}`
                 }
-                className="block truncate text-sm font-medium hover:underline"
+                className="block min-h-6 truncate text-sm font-medium hover:underline"
               >
                 {app.campaign?.title ?? "Campaign"}
               </Link>
@@ -175,7 +175,7 @@ function ApplicationCard({
           {inConversation ? (
             <Link
               href="/creator/messages"
-              className="font-medium text-foreground underline-offset-4 hover:underline"
+              className="inline-flex min-h-6 items-center font-medium text-foreground underline-offset-4 hover:underline"
             >
               Open messages →
             </Link>

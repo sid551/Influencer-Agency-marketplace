@@ -138,7 +138,7 @@ export function ProfileEditForm({
         </div>
         <Link
           href="/creator/profile"
-          className="shrink-0 text-sm text-muted-foreground hover:text-foreground hover:underline underline-offset-4"
+          className="shrink-0 inline-flex min-h-6 items-center text-sm text-muted-foreground hover:text-foreground hover:underline underline-offset-4"
         >
           ← Back to profile
         </Link>

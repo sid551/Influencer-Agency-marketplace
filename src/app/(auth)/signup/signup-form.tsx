@@ -246,7 +246,7 @@ export function SignupForm() {
         Already have an account?{" "}
         <Link
           href={`/login${next ? `?next=${encodeURIComponent(next)}` : ""}`}
-          className="font-medium text-primary hover:underline"
+          className="inline-flex min-h-6 items-center font-medium text-primary hover:underline"
         >
           Log in
         </Link>

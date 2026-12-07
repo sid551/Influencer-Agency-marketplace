@@ -68,7 +68,7 @@ function MessagesView({
             </p>
             <Link
               href="/creator/collaborations"
-              className="text-sm text-primary hover:underline"
+              className="inline-flex min-h-6 items-center text-sm text-primary hover:underline"
             >
               View collaborations
             </Link>
@@ -87,7 +87,7 @@ function MessagesView({
               <Link
                 key={conversation.id}
                 href={`/creator/messages/${conversation.id}`}
-                className="block rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                className="block min-w-0 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >
                 <Card className="transition-colors hover:bg-muted/50">
                   <CardContent className="flex items-center gap-3 p-4">

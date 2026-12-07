@@ -86,13 +86,13 @@ function MessagesView({
             <div className="mt-2 flex flex-wrap justify-center gap-4">
               <Link
                 href="/business/discover-creators"
-                className="text-sm text-primary hover:underline"
+                className="inline-flex min-h-6 items-center text-sm text-primary hover:underline"
               >
                 Discover creators
               </Link>
               <Link
                 href="/business/campaigns/new"
-                className="text-sm text-primary hover:underline"
+                className="inline-flex min-h-6 items-center text-sm text-primary hover:underline"
               >
                 New campaign
               </Link>
@@ -115,7 +115,7 @@ function MessagesView({
                     <Link
                       key={thread.id}
                       href={`/business/messages/${thread.id}`}
-                      className="block rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                      className="block min-w-0 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                     >
                       <Card className="transition-colors hover:bg-muted/50">
                         <CardContent className="flex items-center gap-3 p-4">
@@ -166,7 +166,7 @@ function MessagesView({
                   <Link
                     key={campaign.id}
                     href={campaignMessagesPath(campaign)}
-                    className="block rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                    className="block min-w-0 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                   >
                     <Card className="transition-colors hover:bg-muted/50">
                       <CardContent className="flex items-center gap-3 p-4">

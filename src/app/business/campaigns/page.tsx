@@ -102,7 +102,7 @@ function CampaignRow({ campaign }: { campaign: Campaign }) {
       <div className="min-w-0">
         <Link
           href={campaignPath(campaign, "edit")}
-          className="font-medium hover:underline"
+          className="inline-flex min-h-6 items-center font-medium hover:underline"
         >
           {campaign.title}
         </Link>

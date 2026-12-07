@@ -36,7 +36,7 @@ import {
 } from "@/types/action-state.types";
 
 const selectClass =
-  "flex h-9 w-full rounded-xl border border-input bg-card/80 px-3 py-1 text-sm outline-none focus-visible:ring-3 focus-visible:ring-ring/50";
+  "flex h-9 w-full rounded-xl border border-input bg-card/80 px-3 py-1 text-base outline-none focus-visible:ring-3 focus-visible:ring-ring/50 md:text-sm";
 
 export function CampaignForm({
   action,
@@ -176,7 +176,7 @@ export function CampaignForm({
         <legend className="text-sm font-medium">Platforms</legend>
         <div className="flex flex-wrap gap-x-5 gap-y-2">
           {CAMPAIGN_PLATFORMS.map((platform) => (
-            <label key={platform} className="flex items-center gap-2 text-sm">
+            <label key={platform} className="flex min-h-6 items-center gap-2 text-sm">
               <input
                 type="checkbox"
                 name="platforms"
@@ -199,7 +199,7 @@ export function CampaignForm({
         </p>
         <div className="grid gap-2 sm:grid-cols-3">
           {NICHE_OPTIONS.map((niche) => (
-            <label key={niche} className="flex items-center gap-2 text-sm">
+            <label key={niche} className="flex min-h-6 items-center gap-2 text-sm">
               <input
                 type="checkbox"
                 name="target_niches"

@@ -124,7 +124,7 @@ async function CampaignApplicationsLoader({
     <div className="mx-auto w-full max-w-6xl px-4 py-8">
       <Link
         href="/business/campaigns"
-        className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground"
+        className="inline-flex min-h-6 items-center gap-1 text-sm text-muted-foreground hover:text-foreground"
       >
         <ArrowLeftIcon className="size-4" /> All campaigns
       </Link>
@@ -216,7 +216,7 @@ async function CampaignApplicationsLoader({
                   id="status"
                   name="status"
                   defaultValue={statusFilter}
-                  className="h-9 w-full rounded-xl border border-input bg-card/80 px-3 text-sm"
+                  className="h-9 w-full rounded-xl border border-input bg-card/80 px-3 text-base md:text-sm"
                 >
                   {SIMPLE_APPLICATION_FILTERS.map((filter) => (
                     <option key={filter.value} value={filter.value}>
@@ -233,7 +233,7 @@ async function CampaignApplicationsLoader({
                   id="niche"
                   name="niche"
                   defaultValue={nicheFilter}
-                  className="h-9 w-full rounded-xl border border-input bg-card/80 px-3 text-sm"
+                  className="h-9 w-full rounded-xl border border-input bg-card/80 px-3 text-base md:text-sm"
                 >
                   <option value="all">All niches</option>
                   {nicheOptions.map((niche) => (
@@ -251,7 +251,7 @@ async function CampaignApplicationsLoader({
                   id="sort"
                   name="sort"
                   defaultValue={sort}
-                  className="h-9 w-full rounded-xl border border-input bg-card/80 px-3 text-sm"
+                  className="h-9 w-full rounded-xl border border-input bg-card/80 px-3 text-base md:text-sm"
                 >
                   {BID_SORTS.map((option) => (
                     <option key={option.value} value={option.value}>
@@ -321,7 +321,7 @@ function ApplicationRow({
       <div className="min-w-0">
         <Link
           href={`/business/applications/${application.id}`}
-          className="font-medium hover:underline"
+          className="inline-flex min-h-6 items-center font-medium hover:underline"
         >
           {creatorName}
         </Link>

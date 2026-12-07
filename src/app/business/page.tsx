@@ -147,7 +147,7 @@ async function DashboardLoader() {
                   href={businessProfile.website ?? ""}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="break-all text-primary hover:underline"
+                  className="inline-flex min-h-6 items-center break-all text-primary hover:underline"
                 >
                   {businessProfile.website}
                 </a>
@@ -190,7 +190,7 @@ function CampaignApplicationGroup({
         <div className="min-w-0">
           <Link
             href={campaignPath(campaign, "applications")}
-            className="text-sm font-medium hover:underline"
+            className="inline-flex min-h-6 items-center text-sm font-medium hover:underline"
           >
             {campaign.title}
           </Link>

@@ -41,7 +41,7 @@ export default function HomePage() {
   return (
     <div className="relative overflow-hidden">
       <section className="mx-auto grid w-full max-w-6xl items-center gap-12 px-5 py-14 sm:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:py-28">
-        <div>
+        <div className="min-w-0">
           <div
             className="fx-rise inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1.5 text-xs font-medium text-muted-foreground shadow-sm"
           >
@@ -106,7 +106,7 @@ export default function HomePage() {
           </div>
         </div>
 
-        <div className="relative mx-auto w-full max-w-md">
+        <div className="relative mx-auto w-full max-w-md min-w-0">
           <div className="absolute -inset-10 rounded-[3rem] bg-accent/60 blur-3xl" aria-hidden />
 
           <Spotlight className="relative space-y-4 rounded-3xl">

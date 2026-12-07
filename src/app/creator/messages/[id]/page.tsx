@@ -85,7 +85,7 @@ function ThreadView({
     <div className="mx-auto w-full max-w-4xl px-4 py-8">
       <Link
         href="/creator/messages"
-        className="mb-4 inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline underline-offset-4"
+        className="mb-4 inline-flex min-h-6 items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline underline-offset-4"
       >
         <ArrowLeftIcon className="size-4" /> Back to messages
       </Link>
@@ -142,7 +142,7 @@ function ThreadView({
         <p className="mt-4 text-center text-xs text-muted-foreground">
           <Link
             href={`/creator/collaborations/${detail.collaboration.id}`}
-            className="hover:text-foreground hover:underline"
+            className="inline-flex min-h-6 items-center hover:text-foreground hover:underline"
           >
             View collaboration details
           </Link>

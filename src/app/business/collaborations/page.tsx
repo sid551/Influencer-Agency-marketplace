@@ -91,7 +91,7 @@ async function CollaborationsLoader({
                 id="status"
                 name="status"
                 defaultValue={statusFilter}
-                className="h-9 w-full rounded-xl border border-input bg-card/80 px-3 text-sm"
+                className="h-9 w-full rounded-xl border border-input bg-card/80 px-3 text-base md:text-sm"
               >
                 {SIMPLE_COLLABORATION_FILTERS.map((filter) => (
                   <option key={filter.value} value={filter.value}>
@@ -157,7 +157,7 @@ function CollaborationRow({
       <div className="min-w-0">
         <Link
           href={`/business/collaborations/${collaboration.id}`}
-          className="font-medium hover:underline"
+          className="inline-flex min-h-6 items-center font-medium hover:underline"
         >
           {collaboration.campaign?.title ?? "Collaboration"}
         </Link>

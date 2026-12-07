@@ -83,7 +83,7 @@ function DetailView({ collaboration }: { collaboration: BusinessCollaboration })
     <div className="mx-auto w-full max-w-5xl px-4 py-8">
       <Link
         href="/business/collaborations"
-        className="mb-6 inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline underline-offset-4"
+        className="mb-6 inline-flex min-h-6 items-center gap-1 text-sm text-muted-foreground hover:text-foreground hover:underline underline-offset-4"
       >
         <ArrowLeftIcon className="size-4" /> Back to collaborations
       </Link>
@@ -294,7 +294,7 @@ function DeliverableRow({
           href={deliverable.asset_url ?? ""}
           target="_blank"
           rel="noreferrer"
-          className="mt-2 block truncate text-xs text-primary hover:underline"
+          className="mt-2 block min-h-6 truncate text-xs text-primary hover:underline"
         >
           {deliverable.asset_url}
         </a>

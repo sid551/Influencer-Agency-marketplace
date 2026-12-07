@@ -172,7 +172,10 @@ function RequestCard({ accounts }: { accounts: SocialAccount[] }) {
               {matchingAccounts.length === 0 ? (
                 <p className="text-xs text-muted-foreground">
                   Link your {PLATFORM_LABELS[platform ?? ""] ?? platform} account in{" "}
-                  <Link href="/creator/settings" className="underline">
+                  <Link
+                    href="/creator/settings"
+                    className="inline-flex min-h-6 items-center underline"
+                  >
                     settings
                   </Link>{" "}
                   first.

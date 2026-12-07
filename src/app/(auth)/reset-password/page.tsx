@@ -41,7 +41,7 @@ async function ResetPasswordGate() {
         </p>
         <Link
           href="/forgot-password"
-          className="mt-4 inline-block text-sm font-medium text-primary hover:underline"
+          className="mt-4 inline-flex min-h-6 items-center text-sm font-medium text-primary hover:underline"
         >
           Request a new link
         </Link>

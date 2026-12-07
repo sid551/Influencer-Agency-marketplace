@@ -300,7 +300,7 @@ async function CreatorProfile() {
             <CardContent className="flex items-center gap-2">
               <Link
                 href="/creator/profile/edit"
-                className="inline-flex items-center gap-2 text-sm font-medium"
+                className="inline-flex min-h-6 items-center gap-2 text-sm font-medium"
               >
                 Edit profile details
               </Link>

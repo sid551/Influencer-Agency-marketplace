@@ -373,7 +373,7 @@ export function OnboardingWizard({
         you&apos;re ready.
         <Link
           href="/contact"
-          className="ml-1 underline-offset-4 hover:text-foreground hover:underline"
+          className="ml-1 inline-flex min-h-6 items-center underline-offset-4 hover:text-foreground hover:underline"
         >
           Need help?
         </Link>

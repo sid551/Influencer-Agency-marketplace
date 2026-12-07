@@ -114,7 +114,7 @@ export function LoginForm() {
                   <FormLabel>Password</FormLabel>
                   <Link
                     href="/forgot-password"
-                    className="text-sm text-primary hover:underline"
+                    className="inline-flex min-h-6 items-center text-sm text-primary hover:underline"
                   >
                     Forgot password?
                   </Link>
@@ -161,7 +161,7 @@ export function LoginForm() {
         New here?{" "}
         <Link
           href={`/signup${next ? `?next=${encodeURIComponent(next)}` : ""}`}
-          className="font-medium text-primary hover:underline"
+          className="inline-flex min-h-6 items-center font-medium text-primary hover:underline"
         >
           Create an account
         </Link>

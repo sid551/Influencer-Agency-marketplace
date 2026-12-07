@@ -38,16 +38,16 @@ export default function MarketingLayout({
             </span>
           </div>
           <div className="flex flex-wrap gap-4">
-            <Link href="/about" className="hover:text-foreground">
+            <Link href="/about" className="flex min-h-6 items-center hover:text-foreground">
               About
             </Link>
-            <Link href="/contact" className="hover:text-foreground">
+            <Link href="/contact" className="flex min-h-6 items-center hover:text-foreground">
               Contact
             </Link>
-            <Link href="/login" className="hover:text-foreground">
+            <Link href="/login" className="flex min-h-6 items-center hover:text-foreground">
               Log in
             </Link>
-            <Link href="/signup" className="hover:text-foreground">
+            <Link href="/signup" className="flex min-h-6 items-center hover:text-foreground">
               Join free
             </Link>
           </div>

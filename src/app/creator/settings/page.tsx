@@ -98,7 +98,10 @@ function SocialAccountsSection({
         <h2 className="text-sm font-semibold">Social accounts</h2>
         <p className="text-xs text-muted-foreground">
           Linked accounts stay not verified until we confirm ownership.{" "}
-          <Link href="/creator/profile#verification" className="underline">
+          <Link
+            href="/creator/profile#verification"
+            className="inline-flex min-h-6 items-center underline"
+          >
             Request verification
           </Link>
         </p>

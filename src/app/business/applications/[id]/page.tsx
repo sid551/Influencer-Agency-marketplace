@@ -132,7 +132,7 @@ async function ApplicationLoader({
                 {application.creator?.profile_id ? (
                   <Link
                     href={`/business/discover-creators/${application.creator.profile_id}`}
-                    className="mt-1 inline-flex text-sm font-medium underline-offset-4 hover:underline"
+                    className="mt-1 inline-flex min-h-6 items-center text-sm font-medium underline-offset-4 hover:underline"
                   >
                     View portfolio →
                   </Link>

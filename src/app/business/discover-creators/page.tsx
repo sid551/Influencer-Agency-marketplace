@@ -87,7 +87,7 @@ async function DiscoverCreatorsLoader({ searchParams }: PageProps) {
           id="creator-niche"
           name="niche"
           defaultValue={niche ?? ""}
-          className="h-9 w-full rounded-full border border-input bg-transparent px-4 text-sm outline-none focus-visible:ring-3 focus-visible:ring-ring/50 sm:w-auto"
+          className="h-9 w-full rounded-full border border-input bg-transparent px-4 text-base outline-none focus-visible:ring-3 focus-visible:ring-ring/50 sm:w-auto md:text-sm"
         >
           <option value="">All niches</option>
           {NICHE_OPTIONS.map((option) => (
@@ -192,7 +192,7 @@ function BrowsePagination({
       {page > 1 ? (
         <Link
           href={buildCreatorBrowsePath({ q, niche, page: page - 1 })}
-          className="text-sm font-medium underline-offset-4 hover:underline"
+          className="inline-flex min-h-6 items-center text-sm font-medium underline-offset-4 hover:underline"
         >
           ← Previous
         </Link>
@@ -205,7 +205,7 @@ function BrowsePagination({
       {page < totalPages ? (
         <Link
           href={buildCreatorBrowsePath({ q, niche, page: page + 1 })}
-          className="text-sm font-medium underline-offset-4 hover:underline"
+          className="inline-flex min-h-6 items-center text-sm font-medium underline-offset-4 hover:underline"
         >
           Next →
         </Link>
